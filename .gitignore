@@ -4,3 +4,5 @@ data/
 web_app/
 __pycache__/
 
+config.bat
+node_modules
